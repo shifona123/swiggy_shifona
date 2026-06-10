@@ -1,0 +1,250 @@
+.background{
+    background-color: orangered;
+}
+nav ul li a{
+    font-size: 18px;
+    margin-left: 30px;
+}
+nav ul {
+    margin-left: 300px;
+}
+nav button{
+    font-size: 18px;
+}
+nav{
+    position: relative;
+}
+nav ul li a i{
+    transform: rotate(40deg);
+}
+nav button:hover{
+
+}
+nav ul li a:hover{
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    color: rgb(219, 213, 213);
+}
+.head h1{
+    position: absolute;
+    top: 22%;
+    left: 35%;
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    font-weight: 700;
+}
+.form{
+    position: absolute;
+    top: 50%;
+    left: 30%;
+}
+.card{
+    display: flex;
+    margin-top: -270px;
+    justify-content: center;
+    align-items: center;
+}
+.card .card1{
+    width: 580px;
+}
+.card .card2{
+    width: 580px;
+}
+.food{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.head1 h2{
+    margin-top: 80px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 600;
+}
+.food-list{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    justify-content: center;
+    align-items: center;
+}
+.menu{
+    height: 200px;
+}
+
+.shop{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.head2 h2{
+     margin-top: 100px;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.glorery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    
+}
+.glorery-item img{
+    height: 200px;
+    width: 200px;
+}
+.glorery-item h3{
+    text-align: center;
+    margin-top: 10px;
+    font-size: larger;
+    font-weight: 500;
+    color: rgb(92, 91, 91);
+}
+.hotel h2{
+    margin-top: 100px;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.hotel-card{
+    border: none;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px gray;
+    position: relative;
+}
+.hotel-card img{
+    border-radius: 10px 10px 0 0;
+}
+.all-hotalcard{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.overlay{
+    position: absolute;
+    top: 178px;
+    color: white;
+    font-weight: 700;
+    font-size: large;
+    left: 10px;
+}
+.bor-bottom{
+    padding: 10px 10px;
+}
+.per-amount{
+    display: flex;
+    justify-content: space-between;
+}
+.location{
+    display: flex;
+    justify-content: space-between;
+}
+.location{
+    display: flex;
+    justify-content: space-between;
+}
+.flat-offers{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid;
+    background-color: rgb(68, 138, 68);
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 10px;
+    color: white;
+}
+.bank-offers{
+    border: 1px solid;
+    background-color: rgba(122, 184, 122, 0.545);
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+    color: green;
+
+}
+.scan-img{
+    margin-top: 50px;
+}
+.city-online{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+.city-online h3{
+    border: 1px solid black;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+    color: rgb(92, 91, 91);
+}
+footer{
+    margin-top:50px;
+    background-color:rgb(241,241,241);
+}
+
+.contact{
+    margin-left:100px;
+    margin-right:100px;
+    padding:50px;
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+}
+
+.contact h1{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.contact ul{
+    list-style:none;
+    padding:0;
+}
+
+.contact ul li{
+    line-height:1.9;
+}
+
+footer h3{
+    margin-top:-30px;
+    margin-left:20px;
+}
+
+
+.contact-legal{
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+.life-social{
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+.icons{
+    display:flex;
+    gap:15px;
+    font-size:22px;
+}
+.app-download{
+    border-top: 1px solid gray;
+    width: 80%;
+    margin-left: 100px;
+}
+.app-head h1{
+    font-size: 25px;
+    font-weight: 500;
+    color: rgb(86, 85, 85);
+}
+.app-head img{
+    margin-left: 20px;
+}
+.app-head{
+    display: flex;
+    padding-top: 25px;
+    justify-content: center;
+    align-items: center;
+}
